@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favv Girl's Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lock-screen">
+    <h2>POV: he cried when he opened it 😢</h2>
+    <div class="polaroid">
+      <img src="photo.jpg" alt="Favv Girl">
+      <p>Favv Girl 💙</p>
+    </div>
+    <input type="password" id="passcode" placeholder="Enter passcode" maxlength="4">
+    <button onclick="checkPass()">Unlock</button>
+    <p id="error"></p>
+  </div>
+
+  <div id="birthday-page" class="hidden">
+    <h1>HAPPY BIRTHDAY Favv Girl! 🎂</h1>
+    <div class="cake">🎂 Make a wish!</div>
+    <div class="gifts">
+      <div class="gift">🎁</div>
+      <div class="gift">🎁</div>
+      <div class="gift">🎁</div>
+    </div>
+    <p>Click any gift to open</p>
+  </div>
+
+<script>
+  function checkPass() {
+    const pass = document.getElementById('passcode').value;
+    if(pass === '9258') {
+      document.getElementById('lock-screen').classList.add('hidden');
+      document.getElementById('birthday-page').classList.remove('hidden');
+    } else {
+      document.getElementById('error').innerText = 'Wrong passcode 😢 Try 9258';
+    }
+  }
+</script>
+</body>
+</html>
